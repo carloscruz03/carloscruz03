@@ -84,7 +84,7 @@ ___
 <h2 align="center">Contact me && Review me</h2>
 
 <a href="mailto:cjjosue03@gmail.com"><img alt="GMail Badge" src="https://img.shields.io/badge/GMail-red?logo=gmail&logoColor=blue&logoSize=25&style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/carlos-josué-cruz-peguero-a073562b7" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/carlos-josue-cruz-peguero-a073562b7/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a>
 <a><img alt="Static Badge" src="https://img.shields.io/badge/Portfolio-07007D?logo=&logoColor=blue&logoSize=25&style=for-the-badge"></a>
 <a href="https://app.hackthebox.com/public/users/3644982" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/HackTheBox-D4FF0F?logo=hackthebox&logoColor=blue&logoSize=25&style=for-the-badge"></a>
 <a href="https://leetcode.com/u/carloscruz03/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode&logoColor=black&logoSize=25&style=for-the-badge"></a>
