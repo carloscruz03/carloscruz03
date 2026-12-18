@@ -11,22 +11,28 @@ ___
 - 👨🏽‍💻 I am a seniors student at APEC University.             
 
 ___
-<h2 class="technologies" align="center">Technologies/Stack</h2>
+<h2 class="technologies">Technologies</h2>
 
 <div class="languages">
-  <div class="dotnet">
     <p><strong>Programming</strong></p>
     <img alt="Static Badge" src="https://img.shields.io/badge/.NET%20Core-purple?logo=dotnet&logoColor=white&logoSize=25&style=for-the-badge">
-    <img alt="Static Badge" src="https://img.shields.io/badge/ASP.NET%20Core-purple?logo=dotnet&logoColor=white&logoSize=25&style=for-the-badge">
-    <img alt="Static Badge" src="https://img.shields.io/badge/Entity%20Framework%20Core-purple?logo=dotnet&logoColor=white&logoSize=25&style=for-the-badge">
-  </div>
-  
-  <div class="opensource" justify="center">
+    <img alt="Static Badge" src="https://img.shields.io/badge/java-orange?logo=Java&logoColor=white&logoSize=25&style=for-the-badge">
     <img alt="Static Badge" src="https://img.shields.io/badge/go-cyan?logo=go&logoColor=white&logoSize=25&style=for-the-badge">
     <img alt="Static Badge" src="https://img.shields.io/badge/python-darkblue?logo=python&logoColor=yellow&logoSize=25&style=for-the-badge">
-  </div>
-  <img alt="Static Badge" src="https://img.shields.io/badge/Bash-black?logo=gnubash&logoColor=white&logoSize=25&style=for-the-badge">
+    <img alt="Static Badge" src="https://img.shields.io/badge/Bash-black?logo=gnubash&logoColor=white&logoSize=25&style=for-the-badge">
+    <img alt="Static Badge" src="https://img.shields.io/badge/HTML-orange?logo=html&logoColor=white&logoSize=25&style=for-the-badge">
+    <img alt="Static Badge" src="https://img.shields.io/badge/CSS-blue?logo=css&logoColor=white&logoSize=25&style=for-the-badge">
+    <img alt="Static Badge" src="https://img.shields.io/badge/Javascript-yellow?logo=javascript&logoColor=black&logoSize=25&style=for-the-badge">
 </div>
+
+<div class="language frameworks">
+  <p><strong>Frameworks</strong></p>
+  <img alt="Static Badge" src="https://img.shields.io/badge/React-white?logo=react&logoColor=cyan&logoSize=25&style=for-the-badge">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Spring-white?logo=spring&logoColor=green&logoSize=25&style=for-the-badge">
+  <img alt="Static Badge" src="https://img.shields.io/badge/ASP.NET%20Core-purple?logo=dotnet&logoColor=white&logoSize=25&style=for-the-badge">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Entity%20Framework%20Core-purple?logo=dotnet&logoColor=white&logoSize=25&style=for-the-badge">
+</div>
+
 <div class="tools">
   <p><strong>Tools</strong></p>
   <img alt="Static Badge" src="https://img.shields.io/badge/docker-blue?logo=docker&logoColor=white&logoSize=25&style=for-the-badge">
@@ -36,7 +42,7 @@ ___
 </div>
 
 <div class="database">
-  <div class="SQL" justify="center">
+  <div class="SQL">
     <p><strong>Database</strong></p>
     <img alt="Static Badge" src="https://img.shields.io/badge/PostgreSQL%20-darkblue?logo=postgresql&logoColor=white&logoSize=25&style=for-the-badge">
     <img alt="Static Badge" src="https://img.shields.io/badge/SQlite%20-cyan?logo=sqlite&logoColor=white&logoSize=25&style=for-the-badge">
@@ -44,12 +50,12 @@ ___
     <img alt="Static Badge" src="https://img.shields.io/badge/supabase-lime?logo=supabase&logoColor=white&logoSize=25&style=for-the-badge">
   </div>
 
-  <div class="NoSQL" justify="center">
+  <div class="NoSQL">
     <img alt="Static Badge" src="https://img.shields.io/badge/MongoDB%20-lightgray?logo=mongodb&logoColor=green&logoSize=25&style=for-the-badge">
   </div>
 </div>
 
-<div justify="center">
+<div>
   <p><strong>Operative System</strong></p>
   <img alt="Static Badge" src="https://img.shields.io/badge/Linux-orange?logo=linux&logoColor=black&style=for-the-badge">
   <img alt="Static Badge" src="https://img.shields.io/badge/Kali--Linux-blue?logo=kalilinux&logoColor=white&logoSize=25&style=for-the-badge">
@@ -75,16 +81,13 @@ ___
 
 ___
 
-<h2 align="center">Contact me</h2>
+<h2 align="center">Contact me && Review me</h2>
 
-<dd>
-  <dl><a href="https://app.hackthebox.com/public/users/3644982" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/HackTheBox-D4FF0F?logo=hackthebox&logoColor=blue&logoSize=25&style=for-the-badge"></a> </dl>
- <dl> <a href="https://leetcode.com/u/carloscruz03/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode&logoColor=black&logoSize=25&style=for-the-badge"></a></dl>
-  <dl><a><img alt="Static Badge" src="https://img.shields.io/badge/Portfolio-07007D?logo=&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
-  <dl><a href="https://www.linkedin.com/in/carlos-josué-cruz-peguero-a073562b7" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
-  <dl><a href="mailto:cjjosue03@gmail.com"><img alt="GMail Badge" src="https://img.shields.io/badge/GMail-red?logo=gmail&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
-</dd>
-
+<a href="mailto:cjjosue03@gmail.com"><img alt="GMail Badge" src="https://img.shields.io/badge/GMail-red?logo=gmail&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/carlos-josué-cruz-peguero-a073562b7" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<a><img alt="Static Badge" src="https://img.shields.io/badge/Portfolio-07007D?logo=&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<a href="https://app.hackthebox.com/public/users/3644982" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/HackTheBox-D4FF0F?logo=hackthebox&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<a href="https://leetcode.com/u/carloscruz03/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode&logoColor=black&logoSize=25&style=for-the-badge"></a>
 ___
                                                                                                                                      
                                                  _____ _                 _                        
