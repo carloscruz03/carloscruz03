@@ -75,63 +75,22 @@ ___
 
 ___
 
-<h2 align="center">Link... you must Find Me (zelda reference)</h2>
+<h2 align="center">Contact me</h2>
 
-- You can always find me coding or completing labs 😂. Or completing coding problems 🛠️
-  <a href="https://app.hackthebox.com/public/users/3644982" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/HackTheBox-D4FF0F?logo=hackthebox&logoColor=blue&logoSize=25&style=for-the-badge"></a> <a href="https://leetcode.com/u/carloscruz03/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode&logoColor=black&logoSize=25&style=for-the-badge"></a>
-- (I'm working in my portfolio)
-  <a><img alt="Static Badge" src="https://img.shields.io/badge/Portfolio-07007D?logo=&logoColor=blue&logoSize=25&style=for-the-badge"></a>
-- If you want to recruit me, you can see my Linkedin!
-  <a href="https://www.linkedin.com/in/carlos-josué-cruz-peguero-a073562b7" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a>
-- If you want to talk to me, ask me anything you can send me an email!
-  <a href="mailto:cjjosue03@gmail.com"><img alt="GMail Badge" src="https://img.shields.io/badge/GMail-red?logo=gmail&logoColor=blue&logoSize=25&style=for-the-badge"></a>
+<dd>
+  <dl><a href="https://app.hackthebox.com/public/users/3644982" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/HackTheBox-D4FF0F?logo=hackthebox&logoColor=blue&logoSize=25&style=for-the-badge"></a> </dl>
+ <dl> <a href="https://leetcode.com/u/carloscruz03/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode&logoColor=black&logoSize=25&style=for-the-badge"></a></dl>
+  <dl><a><img alt="Static Badge" src="https://img.shields.io/badge/Portfolio-07007D?logo=&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
+  <dl><a href="https://www.linkedin.com/in/carlos-josué-cruz-peguero-a073562b7" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Linkedin-blue?logo=linkedin&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
+  <dl><a href="mailto:cjjosue03@gmail.com"><img alt="GMail Badge" src="https://img.shields.io/badge/GMail-red?logo=gmail&logoColor=blue&logoSize=25&style=for-the-badge"></a></dl>
+</dd>
 
 ___
-                                                                     #=-*#                                 
-                                                                    =#--##=                                
-                                                                    =#=-#%+                                
-                                                                    =#==#%+                                
-                                                                    =%==#%+                                
-                                                                    =%**%%+                                
-                                                                    =#*+#%=                                
-                                                                    =#==#%+                                
-                                                                    =#--##=                                
-                                                                    =#--#%+                                
-                                                                    =#==#%+                                
-                                                              %%%@%%=%==#%+%@@#%%                          
-                                                           @@%#%##@@%%#*%%%@%##%#%@%                       
-                                                          @%#%######%%++*%%######%#%@                      
-                                                         @%%%##*  %#+=-==--#%  *##%#%@                     
-                                                         %%%###    #***===++    ##%%%%                     
-                                                                   --=++====                               
-                                                                  :-==++====+                              
-                                                                  ===++======                              
-                                                                  ====+======                              
-                                                                  ====+======                              
-                                                                  ====+======                              
-                                                                  ===========                              
-                                                                  ===========                              
-                                                                  ======-----                              
-                                                                  =====------                              
-                                                                  =-===------                              
-                                                                  =----------                              
-                                                                  -----------                              
-                                                                  ------:----                              
-                                                                  -----::::::                              
-                                                                  -----::::::                              
-                                                                  -::::::::::                              
-                                                                  :::::::::::                              
-                                                                  ::::::::...                              
-                                                                                                           
-                                                         .  ..      .        . .  .                        
-                                               . .    ..   .:...--::-:=%-::.:-....:  .::  .  .             
-                                              ..-:. . .-::-:--:.=-::-=###=:.-=::-:-:..-:  ..-:  .          
-                                             :..--:...:--.::=-::===:#######:---:::=-::---.:.-::...         
-                                            -:::---:.:-==---=--===*#########*++-=-=------.::=--.:-=        
-                                          ===-------:-====+:-==++%############+++--=====---:---:-===       
-                                         =+====-====--==+++=-+=*#+=+==+======+#*+-=+-==========--==+++     
-                                        ==+++++=+=+=+++**+===+##%##*++++*+++*%%##==+=+++*+==++++++++*+=    
-                                       =+++++++++++++++*+++=*###%###++*****%#%####*+++*+++=+++*+++**+++=   
-                                      +****+++++****+++****#########################**++++++***+++****+++  
-                                    -**********###*******###########%%%%###%#%#######******###************ 
-                                    #####*##*##############*#####*##########*####*#####*##########*########
+                                                                                                                                     
+                                                 _____ _                 _                        
+                                                |_   _| |__   __ _ _ __ | | __  _   _  ___  _   _ 
+                                                  | | | '_ \ / _` | '_ \| |/ / | | | |/ _ \| | | |
+                                                  | | | | | | (_| | | | |   <  | |_| | (_) | |_| |
+                                                  |_| |_| |_|\__,_|_| |_|_|\_\  \__, |\___/ \__,_|
+                                                                                |___/             
+                                                                       
